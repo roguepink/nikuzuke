@@ -1,0 +1,18 @@
+{
+  "name": "肉付け英語",
+  "short_name": "肉付け英語",
+  "description": "芯をひとつ覚えたら、あとは肉付け。ノブ専用の英会話アプリ。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./?app=nikuzuke-1",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#140c2a",
+  "theme_color": "#140c2a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
